@@ -34,7 +34,7 @@ public class Backend {
 
     // Websites allowed to talk to this server (comma separated, set CORS_ORIGINS to change)
     static final List<String> ALLOWED_ORIGINS = Arrays.asList(env("CORS_ORIGINS",
-            "http://localhost:5500,http://127.0.0.1:5500,https://medicaide.netlify.app").split(","));
+            "http://localhost:5500,http://127.0.0.1:5500,https://medicaide.netlify.app,https://medicaide-1a.netlify.app").split(","));
 
     static final List<String> SPECIALTIES =
             Arrays.asList("Cardiology", "Dermatology", "General medicine", "Pediatrics");
